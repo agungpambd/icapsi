@@ -97,7 +97,7 @@
       document.querySelectorAll('section[id]').forEach(function (s) { spy.observe(s); });
     }
 
-    var revealTargets = document.querySelectorAll('.section-head, .track, .speaker, .card, .timeline li, .pv, .table-wrap, .organizer, .venue-visual');
+    var revealTargets = document.querySelectorAll('.section-head, .track, .speaker, .card, .fee-card, .timeline li, .pv, .organizer, .venue-visual');
     var rev = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { entry.target.classList.add('in'); rev.unobserve(entry.target); }
