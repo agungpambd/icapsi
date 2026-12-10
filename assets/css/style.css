@@ -1117,3 +1117,23 @@ html[data-theme="light"] {
 }
 [data-theme="light"] .conf-date-banner .t-label { color: #172536; }
 [data-theme="light"] .conf-date-banner .t-date { color: var(--gold-dark); }
+
+/* ---------- Batch Tabs for Serpentine Animated Timeline ---------- */
+.batch-tabs {
+  display: flex; justify-content: center; gap: .75rem; margin: -1.2rem auto 2rem;
+}
+.batch-tab {
+  padding: .58rem 1.55rem; border-radius: 999px; cursor: pointer;
+  font-family: "Space Grotesk", sans-serif; font-size: .88rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  background: var(--glass); color: var(--muted);
+  border: 1px solid var(--line);
+  transition: background .22s, color .22s, border-color .22s, transform .2s, box-shadow .22s;
+}
+.batch-tab:hover { color: var(--white); border-color: rgba(232, 196, 139, .45); transform: translateY(-2px); }
+.batch-tab.active {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  color: var(--navy-deep); border-color: transparent;
+  box-shadow: var(--glow-gold);
+}
+[data-theme="light"] .batch-tab:hover { color: #172536; }
+[data-theme="light"] .batch-tab.active { color: var(--navy-deep); }
